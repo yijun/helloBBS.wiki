@@ -1,1 +1,1 @@
-This is a test.
+Ubuntu下搭建wordpress环境 http://www.jianshu.com/p/26d9e752994e
